@@ -16,7 +16,7 @@ name: Auto Format
 # PRs), the bot pushes the fix directly. If not, it posts a comment instead.
 
 on:
-  pull_request_target:
+  pull_request:
     branches: [master]
     types: [opened, synchronize, reopened]
 
@@ -36,7 +36,7 @@ jobs:
       - name: Checkout PR branch
         uses: actions/checkout@v6
         with:
-          token: ${{ secrets.FORMAT_BOT_PAT }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           # Use head SHA (not ref) to avoid TOCTOU races
           ref: ${{ github.event.pull_request.head.sha }}
           repository: ${{ github.event.pull_request.head.repo.full_name }}
