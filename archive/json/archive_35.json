@@ -1,0 +1,1459 @@
+[
+  {
+    "username": "rastogi-codes",
+    "name": "rastogi-codes",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/rastogi-codes",
+        "handle": "GitHub"
+      },
+      {
+        "icon": "fab fa-linkedin",
+        "link": "https://www.linkedin.com/in/krishna-rastogi0/",
+        "handle": "LinkedIn"
+      }
+    ],
+    "about": "I am a B.Tech CSE student and an aspiring software developer.\n    I am starting my open-source journey with my first contribution\n    and looking forward to learning, building, and contributing to\n    meaningful projects.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "JavaScript.info",
+        "link": "https://javascript.info/",
+        "text": "JavaScript.info"
+      }
+    ]
+  },
+  {
+    "username": "vampsoutside",
+    "name": "Kith_",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/Vampsoutside",
+        "handle": "Vampsoutside"
+      }
+    ],
+    "about": "DA-DS-AI/ML student at Hansraj College. Passionate about Music, Money and Fashion. Making my first open source contribution!",
+    "resources": [
+      {
+        "title": "Free interactive coding lessons",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "MDN Web Docs - the best web documentation",
+        "link": "https://developer.mozilla.org/en-US/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Excellent CSS tips and techniques",
+        "link": "https://css-tricks.com/",
+        "text": "CSS-Tricks"
+      }
+    ]
+  },
+  {
+    "username": "sravankarapakula",
+    "name": "sravankarapakula",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/sravankarapakula",
+        "handle": "GitHub Profile"
+      }
+    ],
+    "about": "I am a aspiring software developer. I am new to open source contribution and this is my first contribution.",
+    "resources": [
+      {
+        "title": "freecodecamp",
+        "link": "https://www.freecodecamp.org/news/",
+        "text": "freecodecamp"
+      },
+      {
+        "title": "chai-aur-code",
+        "link": "http://youtube.com/@chaiaurcode",
+        "text": "ChaiAurCode"
+      },
+      {
+        "title": "geeksforgeeks",
+        "link": "https://www.geeksforgeeks.org/",
+        "text": "geeksforgeeks"
+      }
+    ]
+  },
+  {
+    "username": "somuai",
+    "name": "Soumyajit Ghosh",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/somuai",
+        "handle": "somuai"
+      }
+    ],
+    "about": "Full-stack software engineer and open-source contributor focusing on AI agent architectures, TypeScript, Python, and scalable backend infrastructure.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/en-US/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "TypeScript Documentation",
+        "link": "https://www.typescriptlang.org/docs/",
+        "text": "TypeScript Docs"
+      },
+      {
+        "title": "Python Documentation",
+        "link": "https://docs.python.org/3/",
+        "text": "Python Docs"
+      }
+    ]
+  },
+  {
+    "username": "mohitmohan2005-wq",
+    "name": "Mohit Mohan",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/mohitmohan2005-wq",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "I am the coolest and here to learn.",
+    "resources": [
+      {
+        "title": "w3school",
+        "link": "https://w3school.com",
+        "text": "W3schools"
+      },
+      {
+        "title": "googlefonts",
+        "link": "https://fonts.google.com",
+        "text": "Google Fonts"
+      },
+      {
+        "title": "googleanalytics",
+        "link": "https://analytics.google.com",
+        "text": "Google Analytics"
+      }
+    ]
+  },
+  {
+    "username": "jotilohana21",
+    "name": "Joti Lohana",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/jotilohana21",
+        "handle": "jotilohana21"
+      },
+      {
+        "icon": "fab fa-linkedin",
+        "link": "https://www.linkedin.com/in/joti-lohana-6471a62a6",
+        "handle": "Joti Lohana"
+      }
+    ],
+    "about": "CS student at QUEST Nawabshah, Pakistan 🇵🇰. Building AI/ML tools for real-world impact.",
+    "resources": [
+      {
+        "title": "Kaggle",
+        "link": "https://kaggle.com",
+        "text": "Kaggle — Best for ML practice"
+      },
+      {
+        "title": "Roadmap.sh",
+        "link": "https://roadmap.sh",
+        "text": "Roadmap.sh — Dev learning paths"
+      },
+      {
+        "title": "Good First Issue",
+        "link": "https://goodfirstissue.dev",
+        "text": "Good First Issue — Open source"
+      }
+    ]
+  },
+  {
+    "username": "drishtyaggarwal",
+    "name": "Drishty Aggarwal",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/Drishtyaggarwal",
+        "handle": "Drishtyaggarwal"
+      }
+    ],
+    "about": "BCA graduate | Aspiring SDE | Building BingeBase & solving DSA daily",
+    "resources": [
+      {
+        "title": "Striver's DSA Sheet",
+        "link": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "text": "Striver's A2Z DSA Sheet"
+      },
+      {
+        "title": "Good First Issue",
+        "link": "https://goodfirstissue.dev",
+        "text": "Good First Issue"
+      },
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org",
+        "text": "MDN Web Docs"
+      }
+    ]
+  },
+  {
+    "username": "dean-op",
+    "name": "Dean",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/Dean-op",
+        "handle": "Dean-op"
+      }
+    ],
+    "about": "Passionate about AI Agents, LLM applications, and full-stack engineering.",
+    "resources": [
+      {
+        "title": "GitHub",
+        "link": "https://github.com",
+        "text": "GitHub"
+      },
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Vue.js",
+        "link": "https://vuejs.org",
+        "text": "Vue.js"
+      }
+    ]
+  },
+  {
+    "username": "jawadnoori1718",
+    "name": "Jawad Noori",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/Jawadnoori1718",
+        "handle": "Jawadnoori1718"
+      }
+    ],
+    "about": "Computer Science student interested in software engineering and artificial intelligence.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "GitHub Documentation",
+        "link": "https://docs.github.com",
+        "text": "GitHub Docs"
+      },
+      {
+        "title": "Free Coding Tutorials",
+        "link": "https://www.freecodecamp.org",
+        "text": "freeCodeCamp"
+      }
+    ]
+  },
+  {
+    "username": "rogelrc",
+    "name": "Rogel Ramírez Cabreja",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/RogelRC",
+        "handle": "GitHub"
+      },
+      {
+        "icon": "fab fa-telegram",
+        "link": "https://t.me/fingerstick0394",
+        "handle": "Telegram"
+      },
+      {
+        "icon": "fab fa-discord",
+        "link": "https://discord.com/users/1136464673479340203",
+        "handle": "Discord"
+      }
+    ],
+    "about": "Computer Sciences Engineer and freelancer building web applications, graduated from the\n    University of Computer Sciences (UCI).",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "GitHub Trending",
+        "link": "https://github.com/trending",
+        "text": "GitHub Trending"
+      },
+      {
+        "title": "Stack Overflow",
+        "link": "https://stackoverflow.com/",
+        "text": "Stack Overflow"
+      }
+    ]
+  },
+  {
+    "username": "princebad",
+    "name": "Prince Badsiwal",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/PrinceBad",
+        "handle": "GitHub"
+      },
+      {
+        "icon": "fab fa-linkedin",
+        "link": "https://linkedin.com/in/Prince_Badsiwal",
+        "handle": "LinkedIn"
+      }
+    ],
+    "about": "Software engineer specializing in on-device AI, Android runtime optimization,\n    and high-performance full-stack applications.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Android Developers",
+        "link": "https://developer.android.com/",
+        "text": "Android Developers"
+      },
+      {
+        "title": "Hugging Face",
+        "link": "https://huggingface.co/",
+        "text": "Hugging Face"
+      }
+    ]
+  },
+  {
+    "username": "devika2806",
+    "name": "Devika Sawant",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/DEVIKA2806",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "BSc Computer Science graduate and aspiring web developer building projects with HTML, CSS, JavaScript, and Node.js.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Developer Roadmaps",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      },
+      {
+        "title": "Free Coding Courses",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      }
+    ]
+  },
+  {
+    "username": "abdellox",
+    "name": "Abdel Ali",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/Abdellox",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Software Engineer from Morocco passionate about open source and building tools that help developers.",
+    "resources": [
+      {
+        "title": "roadmap.sh",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "GitHub",
+        "link": "https://github.com",
+        "text": "GitHub"
+      }
+    ]
+  },
+  {
+    "username": "ibrahimali111",
+    "name": "Ibrahim",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/ibrahimali111",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Developer passionate about open source, cloud automation, Docker, and building clean tools.",
+    "resources": [
+      {
+        "title": "roadmap.sh",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      },
+      {
+        "title": "Docker Hub",
+        "link": "https://hub.docker.com/",
+        "text": "Docker Hub"
+      },
+      {
+        "title": "Python Documentation",
+        "link": "https://docs.python.org/3/",
+        "text": "Python Docs"
+      }
+    ]
+  },
+  {
+    "username": "sktamalik",
+    "name": "Andi Sakta Malik",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/sktamalik",
+        "handle": "my github profile"
+      }
+    ],
+    "about": "Full Stack Web Developer from Makassar, Indonesia. Laravel, Next.js, WordPress.",
+    "resources": [
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/news/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "Tailwind CSS docs",
+        "link": "https://tailwindcss.com/docs",
+        "text": "Tailwind CSS docs"
+      },
+      {
+        "title": "Laravel docs",
+        "link": "https://laravel.com/docs",
+        "text": "Laravel docs"
+      }
+    ]
+  },
+  {
+    "username": "hhshah2809",
+    "name": "Het Is Cool",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/hhshah2809",
+        "handle": "GitHub"
+      },
+      {
+        "icon": "fa-solid fa-school",
+        "link": "https://leetcode.com/hetshah005",
+        "handle": "LeetCode"
+      }
+    ],
+    "about": "I am really cool and like to code websites",
+    "resources": [
+      {
+        "title": "lc",
+        "link": "https://leetcode.com",
+        "text": "leetcode"
+      },
+      {
+        "title": "googlefonts",
+        "link": "https://fonts.google.com",
+        "text": "Google Fonts"
+      },
+      {
+        "title": "googleanalytics",
+        "link": "https://analytics.google.com",
+        "text": "Google Analytics"
+      }
+    ]
+  },
+  {
+    "username": "yzh888",
+    "name": "Zihao (Hanser) Yan",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/yzh888",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Master of Computer Science student at the University of Sydney,\n    interested in backend development, computer vision, and AI agents.",
+    "resources": [
+      {
+        "title": "Python Docs",
+        "link": "https://docs.python.org/3/",
+        "text": "Python Docs"
+      },
+      {
+        "title": "OpenCV Docs",
+        "link": "https://docs.opencv.org/",
+        "text": "OpenCV Docs"
+      },
+      {
+        "title": "GitHub Docs",
+        "link": "https://docs.github.com/",
+        "text": "GitHub Docs"
+      }
+    ]
+  },
+  {
+    "username": "sweranauman-sketch",
+    "name": "Swera Nauman",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/sweranauman-sketch",
+        "handle": "my github profile"
+      }
+    ],
+    "about": "Student",
+    "resources": [
+      {
+        "title": "freecodecamp",
+        "link": "https://www.freecodecamp.org/news/",
+        "text": "freecodecamp"
+      },
+      {
+        "title": "css-tricks",
+        "link": "https://css-tricks.com/category/articles/",
+        "text": "css-tricks"
+      },
+      {
+        "title": "geeksforgeeks",
+        "link": "https://www.geeksforgeeks.org/",
+        "text": "geeksforgeeks"
+      }
+    ]
+  },
+  {
+    "username": "dakcoe",
+    "name": "dakcoe",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/dakcoe",
+        "handle": "dakcoe"
+      }
+    ],
+    "about": "Hello! I am a developer who loves building cool games and web projects.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "GitHub",
+        "link": "https://github.com",
+        "text": "GitHub"
+      },
+      {
+        "title": "Matter.js",
+        "link": "https://brm.io/matter-js/",
+        "text": "Matter.js"
+      }
+    ]
+  },
+  {
+    "username": "dixtuel",
+    "name": "Asrın Kılıç",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/dixtuel",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Software developer, AI systems architect and open source contributor.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/en-US/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "The Rust Programming Language",
+        "link": "https://doc.rust-lang.org/book/",
+        "text": "The Rust Book"
+      },
+      {
+        "title": "Developer Roadmaps",
+        "link": "https://roadmap.sh",
+        "text": "Roadmap.sh"
+      }
+    ]
+  },
+  {
+    "username": "naveenkumarmasabathula",
+    "name": "Masabathula Naveen Kumar",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/Naveenkumarmasabathula",
+        "handle": "GitHub"
+      },
+      {
+        "icon": "fab fa-linkedin",
+        "link": "https://www.linkedin.com/in/masabathulanaveenkumar",
+        "handle": "LinkedIn"
+      },
+      {
+        "icon": "fas fa-code",
+        "link": "https://leetcode.com/u/Naveen_CP/",
+        "handle": "LeetCode"
+      }
+    ],
+    "about": "Full-stack developer and B.Tech CSE student at RGUKT Srikakulam, building with the MERN stack and Next.js.\n    Web dev intern at ScaleOxperts, and I run Aakaar, a freelance web design studio for local businesses.",
+    "resources": [
+      {
+        "title": "Comprehensive docs for HTML, CSS, JS",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Official Next.js documentation",
+        "link": "https://nextjs.org/docs",
+        "text": "Next.js Docs"
+      },
+      {
+        "title": "Free coding tutorials and projects",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      }
+    ]
+  },
+  {
+    "username": "jaideepkrishna2008-ui",
+    "name": "Jaideep Krishna A",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/jaideepkrishna2008-ui",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "AI and Data Science student, Microsoft Store app publisher, and open-source enthusiast passionate about building high-performance developer tools.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Python Documentation",
+        "link": "https://docs.python.org/3/",
+        "text": "Python Docs"
+      },
+      {
+        "title": "GitHub Docs",
+        "link": "https://docs.github.com/",
+        "text": "GitHub Docs"
+      }
+    ]
+  },
+  {
+    "username": "rajeevranjany",
+    "name": "Rajeev Ranjan",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/RajeevRanjany",
+        "handle": "RajeevRanjany"
+      }
+    ],
+    "about": "I'm Rajeev Ranjan, an SDE & AI Engineer with ~9 months of experience.",
+    "resources": [
+      {
+        "title": "Hitesh Choudhary YouTube",
+        "link": "https://www.youtube.com/@HiteshCodeLab",
+        "text": "Hitesh Choudhary - YouTube"
+      },
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org",
+        "text": "freeCodeCamp"
+      }
+    ]
+  },
+  {
+    "username": "mezouar-oualid-abdelbar",
+    "name": "walid",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/mezouar-oualid-abdelbar",
+        "handle": "walid"
+      }
+    ],
+    "about": "im walid and i love coding.",
+    "resources": [
+      {
+        "title": "for everything",
+        "link": "https://www.w3schools.com/",
+        "text": "w3schools"
+      },
+      {
+        "title": "for short tutorials",
+        "link": "https://www.youtube.com/@BroCodez",
+        "text": "bro code"
+      },
+      {
+        "title": "for laravel tutorials",
+        "link": "https://laracasts.com/",
+        "text": "laracasts"
+      }
+    ]
+  },
+  {
+    "username": "vigyamishra43-eng",
+    "name": "Vigya Mishra",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/vigyamishra43-eng",
+        "handle": "vigyamishra43-eng"
+      }
+    ],
+    "about": "I'm a Btech CSE student. Learning to make my first open source contribution.",
+    "resources": [
+      {
+        "title": "Web development documentation",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN web resource"
+      },
+      {
+        "title": "Free coding lessons",
+        "link": "https://www.freecodecamp.org/",
+        "text": "Free code camp"
+      },
+      {
+        "title": "Git and GitHub documentation",
+        "link": "https://docs.github.com/",
+        "text": "Github"
+      }
+    ]
+  },
+  {
+    "username": "ayuuxploits",
+    "name": "Ayush Kumar",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/ayuuXploits",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Hello! I'm Ayush and this is my first open source contribution on this repo to earn the Pull Shark badge!",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Stack Overflow",
+        "link": "https://stackoverflow.com/",
+        "text": "Stack Overflow"
+      },
+      {
+        "title": "GitHub",
+        "link": "https://github.com/",
+        "text": "GitHub"
+      }
+    ]
+  },
+  {
+    "username": "karnika-23",
+    "name": "Karnika-Vadivel",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/KARNIKA-23",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "I’m a AI&ML student interested in software development, AI/ML, \n    and UI/UX. I enjoy learning new technologies, building projects, and \n    contributing to open-source communities.",
+    "resources": [
+      {
+        "title": "Figma",
+        "link": "https://www.figma.com/",
+        "text": "Figma"
+      },
+      {
+        "title": "Stitch",
+        "link": "https://stitch.withgoogle.com",
+        "text": "Stitch"
+      },
+      {
+        "title": "Bootstrap",
+        "link": "https://getbootstrap.com",
+        "text": "Bootstrap"
+      },
+      {
+        "title": "Python-Karni",
+        "link": "https://github.com/KARNIKA-23/pydude.git",
+        "text": "Python"
+      }
+    ]
+  },
+  {
+    "username": "suryanshasayth936-ux",
+    "name": "Suryannsha Sayt",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/suryanshasayth936-ux",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "BTech 2nd year student, trying OpenSource for the first time",
+    "resources": []
+  },
+  {
+    "username": "yashdev6767",
+    "name": "Yash Patel",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/YashDev6767",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "This is my Contribution as a 1st Year student at Msot.",
+    "resources": []
+  },
+  {
+    "username": "kunal988-gif",
+    "name": "Kunal Patel",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/Kunal988-gif",
+        "handle": "Kunal988-gif"
+      }
+    ],
+    "about": "I'm learning web development, Git, GitHub, and open source. I'm excited to contribute and learn from the open-source community.",
+    "resources": [
+      {
+        "title": "MDN HTML",
+        "link": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+        "text": "MDN HTML"
+      },
+      {
+        "title": "MDN CSS",
+        "link": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+        "text": "MDN CSS"
+      },
+      {
+        "title": "GitHub Docs",
+        "link": "https://docs.github.com/en/get-started",
+        "text": "GitHub Docs"
+      }
+    ]
+  },
+  {
+    "username": "deepakkr7975",
+    "name": "Deepak Kumar",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/deepakkr7975",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Hi, my name is Deepak and I’m passionate about computing and keen to learn and improve in the world of software development. I work with frameworks such as Spring Boot, ML, Agentic AI.",
+    "resources": [
+      {
+        "title": "W3Schools",
+        "link": "https://www.w3schools.com/",
+        "text": "W3Schools"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "YouTube - freeCodeCamp",
+        "link": "https://www.youtube.com/@freecodecampes",
+        "text": "YouTube - freeCodeCamp"
+      }
+    ]
+  },
+  {
+    "username": "milannsharma",
+    "name": "Milan Sharma",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/MilannSharma",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Full-stack developer building AI-assisted screencasting and video productivity tools.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/en-US/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Developer Roadmaps",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      },
+      {
+        "title": "Vite",
+        "link": "https://vitejs.dev/",
+        "text": "Vite"
+      }
+    ]
+  },
+  {
+    "username": "kevinjosh10",
+    "name": "Kevin Joshua",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/kevinjosh10",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Software engineer and open-source enthusiast passionate about building developer tools and accessible applications.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/en-US/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Developer Roadmaps",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      },
+      {
+        "title": "Astro",
+        "link": "https://astro.build/",
+        "text": "Astro"
+      }
+    ]
+  },
+  {
+    "username": "khoahaaoj",
+    "name": "Ha Nhat Khoa",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/khoahaaoj",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Cybersecurity Student at UIT (VNU-HCM). Passionate about Game Development and Ethical Hacking.",
+    "resources": [
+      {
+        "title": "roadmap.sh",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      },
+      {
+        "title": "Pygame",
+        "link": "https://www.pygame.org/",
+        "text": "Pygame"
+      },
+      {
+        "title": "OverTheWire",
+        "link": "https://overthewire.org/wargames/",
+        "text": "OverTheWire"
+      }
+    ]
+  },
+  {
+    "username": "ameer77-tech",
+    "name": "Shaik Mohamamd Ameer",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/Ameer77-tech",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "HI, My Name Is Shaik Mohamamd Ameer, Happy to contribute to the repo, still learning things focusing on becoming an Engineer who knows Systems - started with backend engineering with Node.js",
+    "resources": [
+      {
+        "title": "W3Schools",
+        "link": "https://www.w3schools.com/",
+        "text": "W3Schools"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "BettaTech",
+        "link": "https://www.youtube.com/@BettaTech",
+        "text": "BettaTech"
+      },
+      {
+        "title": "YouTube - freeCodeCamp",
+        "link": "https://www.youtube.com/@freecodecampes",
+        "text": "YouTube - freeCodeCamp"
+      }
+    ]
+  },
+  {
+    "username": "3dagger",
+    "name": "SooHyun Lee",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/3dagger",
+        "handle": "3dagger"
+      }
+    ],
+    "about": "hi im 3dagger",
+    "resources": [
+      {
+        "title": "Web docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "GitHub docs",
+        "link": "https://docs.github.com/",
+        "text": "GitHub Docs"
+      },
+      {
+        "title": "Developer roadmaps",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      }
+    ]
+  },
+  {
+    "username": "e-luque",
+    "name": "Cristian Luque",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/e-luque",
+        "handle": "My Github"
+      },
+      {
+        "icon": "fa-brands fa-youtube",
+        "link": "https://www.youtube.com/@cristian46jerez",
+        "handle": "My Youtube Channel"
+      }
+    ],
+    "about": "Hi! You can call me Luque, I'm a Web Design Student and a Gamer!",
+    "resources": [
+      {
+        "title": "PHP dot net",
+        "link": "https://www.php.net/",
+        "text": "PHP Documentation"
+      },
+      {
+        "title": "Docs Python",
+        "link": "https://docs.python.org/3/",
+        "text": "Python Documentation"
+      },
+      {
+        "title": "Javascript wiki",
+        "link": "https://developer.mozilla.org/es/docs/Web/JavaScript",
+        "text": "Javascript Guide"
+      }
+    ]
+  },
+  {
+    "username": "samtheman8620",
+    "name": "SamTheMan8620",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/SamTheMan8620",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "This is my first PR.",
+    "resources": []
+  },
+  {
+    "username": "jgarrido95",
+    "name": "Jorge Garrido",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/JGarrido95",
+        "handle": "JGarrido95"
+      }
+    ],
+    "about": "Ey! I'm Jorge, a second year web application developer student. I'm starting using now Git-Hub and trying to figure out and learn how to contribute properly in different projects here in Git-Hub.",
+    "resources": [
+      {
+        "title": "roadmap.sh",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "codecademy",
+        "link": "https://www.codecademy.com/resources/cheatsheets/all",
+        "text": "codecademy"
+      }
+    ]
+  },
+  {
+    "username": "nuro-frantastic",
+    "name": "Francisco",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/Nuro-Frantastic",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "I'm a web development student learning Python, HTML, CSS, JavaScript and Git.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "Git Documentation",
+        "link": "https://git-scm.com/doc",
+        "text": "Git Documentation"
+      }
+    ]
+  },
+  {
+    "username": "iescman2002",
+    "name": "Iker",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/iescman2002",
+        "handle": "Github"
+      }
+    ],
+    "about": "I'm a full-stack development student currently learning how to contribute to GitHub projects.",
+    "resources": [
+      {
+        "title": "First Resource",
+        "link": "https://www.learnpython.org/es/",
+        "text": "Learning Python"
+      },
+      {
+        "title": "Second Resource",
+        "link": "https://www.learnjavaonline.org/",
+        "text": "Learning Java"
+      },
+      {
+        "title": "Third Resource",
+        "link": "https://www.w3schools.com/",
+        "text": "Learning most languages"
+      }
+    ]
+  },
+  {
+    "username": "esteba199",
+    "name": "Adulis Lopez",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/esteba199",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Hi, my name is Adulis and I’m passionate about computing and keen to learn and improve in the world of software development. I work with frameworks such as Bootstrap, TailwindCSS, Laravel and Spring Boot.",
+    "resources": [
+      {
+        "title": "W3Schools",
+        "link": "https://www.w3schools.com/",
+        "text": "W3Schools"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "BettaTech",
+        "link": "https://www.youtube.com/@BettaTech",
+        "text": "BettaTech"
+      }
+    ]
+  },
+  {
+    "username": "lidianavarro97",
+    "name": "Lidia Navarro",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/LidiaNavarro97",
+        "handle": "LidiaNavarro97"
+      }
+    ],
+    "about": "Soy una estudiante de 2ºDAW y me interesa mucho el desarrollo web y la creación de nuevos proyectos. \n    Actualmente estoy aprendiendo tecnologías como Java, JavaScript, Python... \n    Tengo muchas ganas de seguir aprendiendo y mejorar mis habilidades",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "W3Schools",
+        "link": "https://www.w3schools.com/",
+        "text": "W3Schools"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      }
+    ]
+  },
+  {
+    "username": "smateos0712",
+    "name": "Sergio Mateos",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/smateos0712",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Hola! soy Sergio, estudiante de segundo de DAW. Tengo muchas ganas de aprender, actualmente estoy aprendiendo JavaScript y Python en React y Django.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/es-ES/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "Stack Overflow",
+        "link": "https://stackoverflow.com/",
+        "text": "Stack Overflow"
+      }
+    ]
+  },
+  {
+    "username": "altamashahmad",
+    "name": "Altamash Ahmad",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/AltamashAhmad",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Full Stack Software Engineer specializing in TypeScript, Next.js, React, Node.js, and PostgreSQL. Open source contributor.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Next.js Documentation",
+        "link": "https://nextjs.org/docs",
+        "text": "Next.js Docs"
+      },
+      {
+        "title": "TypeScript Documentation",
+        "link": "https://www.typescriptlang.org/docs/",
+        "text": "TypeScript Docs"
+      }
+    ]
+  },
+  {
+    "username": "robertoponcepaniagua",
+    "name": "Roberto Ponce Paniagua",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/robertoponcepaniagua",
+        "handle": "Github"
+      }
+    ],
+    "about": "I'm a Web Development student (DAW) interested in both frontend and backend development. I'm currently improving my skills in JavaScript, PHP, HTML, CSS, databases and Git, while learning to build complete web applications and contribute to open source projects.",
+    "resources": [
+      {
+        "title": "HTML Documentation",
+        "link": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+        "text": "HTML Documentation"
+      },
+      {
+        "title": "JavaScript Documentation",
+        "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+        "text": "JavaScript Documentation"
+      },
+      {
+        "title": "PHP Manual",
+        "link": "https://www.php.net/manual/en/",
+        "text": "PHP Manual"
+      }
+    ]
+  },
+  {
+    "username": "anishkundu980",
+    "name": "Anish Kundu",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/anishkundu980",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Final-year ECE student learning full-stack web development with React\n    and exploring open source contributions. I enjoy building real-world\n    projects and improving my coding skills.",
+    "resources": [
+      {
+        "title": "MDN Web Docs",
+        "link": "https://developer.mozilla.org/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "React Documentation",
+        "link": "https://react.dev/",
+        "text": "React Documentation"
+      },
+      {
+        "title": "GitHub Docs",
+        "link": "https://docs.github.com/",
+        "text": "GitHub Docs"
+      }
+    ]
+  },
+  {
+    "username": "rishitha-dhanala",
+    "name": "Rishitha Dhanala",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/RISHITHA-DHANALA",
+        "handle": "GitHub"
+      }
+    ],
+    "about": "Hi, I'm Rishitha, a Computer Science student learning web development\n    and exploring open-source contributions. I enjoy building projects,\n    improving my coding skills, and learning new technologies.",
+    "resources": [
+      {
+        "title": "W3Schools",
+        "link": "https://www.w3schools.com/",
+        "text": "W3Schools"
+      },
+      {
+        "title": "freeCodeCamp",
+        "link": "https://www.freecodecamp.org/",
+        "text": "freeCodeCamp"
+      },
+      {
+        "title": "roadmap.sh",
+        "link": "https://roadmap.sh/",
+        "text": "roadmap.sh"
+      }
+    ]
+  },
+  {
+    "username": "marcopalomequemonje",
+    "name": "Marco Palomeque",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://www.github.com/marcopalomequemonje",
+        "handle": "Your handle"
+      }
+    ],
+    "about": "DAW student from Spain learning full stack web development, one commit at a time.",
+    "resources": [
+      {
+        "title": "Documentación de referencia de HTML, CSS y JavaScript",
+        "link": "https://developer.mozilla.org/es/",
+        "text": "MDN Web Docs"
+      },
+      {
+        "title": "Manual oficial de PHP en español",
+        "link": "https://www.php.net/manual/es/",
+        "text": "Manual de PHP"
+      },
+      {
+        "title": "Libro oficial y gratuito para aprender Git",
+        "link": "https://git-scm.com/book/es/v2",
+        "text": "Pro Git"
+      }
+    ]
+  },
+  {
+    "username": "oalvluc0702",
+    "name": "Óscar Álvarez",
+    "contacts": [
+      {
+        "icon": "fab fa-github",
+        "link": "https://github.com/oalvluc0702",
+        "handle": "oalvluc0702"
+      }
+    ],
+    "about": "Soy un estudiante de desarrollo web que le gusta aprender cosas nuevas y no tan nuevas.",
+    "resources": [
+      {
+        "title": "Java",
+        "link": "https://www.java.com/es/",
+        "text": "Java"
+      },
+      {
+        "title": "PHP",
+        "link": "https://www.php.net/",
+        "text": "PHP"
+      },
+      {
+        "title": "django",
+        "link": "https://docs.djangoproject.com/en/6.1/",
+        "text": "django"
+      }
+    ]
+  }
+]
